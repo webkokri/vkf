@@ -77,7 +77,7 @@ export default function Home1() {
       </section>
 
       <section className="split navy">
-        <div className="photo"><Photo photo={photos.jersey} /></div>
+        <div className="photo"><Photo photo={photos.kabaddibw} /></div>
         <div className="text">
           <h2>Latest results</h2>
           {results.slice(0, 4).map((r) => <Result key={r.home + r.date + r.away} result={r} />)}

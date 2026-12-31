@@ -5,6 +5,7 @@ import jersey from '../assets/photos/jersey.jpg'
 import hold from '../assets/photos/hold.jpg'
 import arena from '../assets/photos/arena.jpg'
 import lunge from '../assets/photos/lunge.jpg'
+import kabaddibw from '../assets/photos/kabaddibw.jpg'
 
 // position keeps the action in view when a photo is cropped.
 export const photos = {
@@ -15,6 +16,7 @@ export const photos = {
   hold: { src: hold, alt: 'Two players go down in a tackle by a packed sideline', position: '72% 72%' },
   arena: { src: arena, alt: 'An indoor arena with a kabaddi mat laid out', position: '50% 80%', gray: true },
   lunge: { src: lunge, alt: 'A raider in a dark kit stretches for a touch', position: '60% 38%' },
+  kabaddibw: { src: kabaddibw, alt: 'Kabaddi players square up on a grass court in front of a packed crowd', position: '50% 50%' },
 }
 
 export const gallery = [
