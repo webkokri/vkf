@@ -1,6 +1,7 @@
 export const site = {
-  name: 'Kabaddi Federation',
-  namePunjabi: 'ਕਬੱਡੀ ਫੈਡਰੇਸ਼ਨ',
+  name: 'BC United Kabaddi Federation',
+  logo: '/logo.png',
+  namePunjabi: 'ਬੀ.ਸੀ. ਯੂਨਾਈਟਿਡ ਕਬੱਡੀ ਫੈਡਰੇਸ਼ਨ',
 
   // Which design opens at "/": 'home1' (matches first) or 'home2' (members first).
   // Both can always be previewed at /home-1 and /home-2.

@@ -8,7 +8,7 @@ export default function Header() {
     <header className="header">
       <div className="wrap">
         <Link to="/" className="brand">
-          <img src="/favicon.svg" width="52" height="52" alt="" />
+          <img src={site.logo} width="68" height="68" alt="" />
           <span>
             <span className="display">{site.name}</span>
             <span lang="pa">{site.namePunjabi}</span>

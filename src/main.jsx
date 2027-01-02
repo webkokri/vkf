@@ -15,3 +15,12 @@ createRoot(document.getElementById('root')).render(
     </BrowserRouter>
   </StrictMode>,
 )
+
+// Keep the loader up long enough to see the logo turn, then fade it out.
+const loader = document.getElementById('loader')
+if (loader) {
+  setTimeout(() => {
+    loader.classList.add('done')
+    setTimeout(() => loader.remove(), 400)
+  }, Math.max(0, 1600 - performance.now()))
+}

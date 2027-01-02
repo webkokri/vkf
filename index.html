@@ -2,13 +2,33 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0b1020" />
-    <meta name="description" content="The Kabaddi Federation: fixtures, results, clubs, member organizations and officials." />
-    <title>Kabaddi Federation</title>
+    <meta name="description" content="BC United Kabaddi Federation: fixtures, results, clubs, member organizations and officials." />
+    <title>BC United Kabaddi Federation</title>
+    <link rel="preload" as="image" href="/logo.png" />
+    <style>
+      /* Page loader: inline so it shows before the app downloads. main.jsx removes it. */
+      #loader { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #fff; transition: opacity 0.4s, visibility 0.4s; animation: loader-timeout 0s 8s forwards; }
+      #loader.done { opacity: 0; visibility: hidden; }
+      #loader div { position: relative; width: min(220px, 60vw); aspect-ratio: 1; animation: loader-in 0.4s ease-out both; }
+      #loader img { position: absolute; inset: 0; width: 100%; height: 100%; }
+      /* The lettering turns; a copy clipped to the centre keeps the flag upright. */
+      #loader img:first-child { animation: loader-spin 8s linear infinite; }
+      #loader img:last-child { clip-path: circle(39.3%); }
+      @keyframes loader-in { from { opacity: 0; transform: scale(0.8); } }
+      @keyframes loader-spin { to { transform: rotate(1turn); } }
+      @keyframes loader-timeout { to { visibility: hidden; } }
+      @media (prefers-reduced-motion: reduce) { #loader div, #loader img:first-child { animation: none; } }
+    </style>
+    <noscript><style>#loader { display: none; }</style></noscript>
   </head>
   <body>
+    <div id="loader" aria-hidden="true">
+      <div><img src="/logo.png" alt="" /><img src="/logo.png" alt="" /></div>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

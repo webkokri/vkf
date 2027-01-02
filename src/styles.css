@@ -104,6 +104,7 @@ h2 + .lead { margin-top: 8px; }
 .footer-top > .alerts { flex: 1.6 1 340px; min-width: 0; }
 .footer-top > .contact { flex: 1 1 160px; }
 .footer h3 { margin-bottom: 4px; }
+.footer-logo { display: block; margin-bottom: 18px; }
 .footer nav a { display: block; padding: 5px 0; }
 .footer .alerts p { margin: 8px 0 18px; }
 .footer .alerts .form { gap: 12px; align-items: flex-end; }
@@ -332,7 +333,9 @@ figcaption { padding-top: 10px; font-weight: 600; }
   .finder { margin-top: 44px; padding: 22px 18px 18px; }
   .header .wrap { gap: 10px; }
   .brand { gap: 9px; }
-  .brand img { width: 42px; height: 42px; }
+  .brand img { width: 52px; height: 52px; }
+  .brand { flex: 1 1 0; min-width: 0; }
+  .brand img { flex: none; }
   .brand .display { font-size: 25px; }
   .brand [lang='pa'] { font-size: 13px; }
   .menu-button { display: inline-flex; padding-inline: 16px; }
@@ -354,6 +357,10 @@ figcaption { padding-top: 10px; font-weight: 600; }
   .menu { display: contents; }
 }
 
+/* The menu takes its own row when it no longer fits beside the name */
+@media (min-width: 761px) and (max-width: 1180px) {
+  .main-nav { order: 1; flex-basis: 100%; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }

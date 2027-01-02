@@ -19,6 +19,7 @@ export default function Footer() {
             <p role="status" className={status.error ? 'status error' : 'status'}>{status.text}</p>
           </div>
           <div className="contact">
+            <img className="footer-logo" src={site.logo} width="120" height="120" alt={`${site.name} logo`} loading="lazy" />
             <h3>Contact</h3>
             <p className="muted">{site.address}<br />{site.phone}<br />{site.email}</p>
           </div>

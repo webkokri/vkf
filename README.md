@@ -1,4 +1,4 @@
-# Kabaddi Federation website
+# BC United Kabaddi Federation website
 
 React 19, Vite and React Router. Plain JavaScript and one stylesheet, with no UI library.
 
@@ -60,5 +60,4 @@ Upload `dist/` to any static host. Every address must return `index.html`, or re
 - Replace the sample clubs, players, scores, fixtures and news.
 - Fill in everything in square brackets, such as `[YOUR PHONE]` and `[Full name]`. Search `src/data` for `[`.
 - Have the federation approve the values and document list in `about.js`.
-- Replace the placeholder logo in `public/favicon.svg`.
 - Photos are from Pexels (Tamhasip Khan) and Unsplash (Rajesh Rajput, Arto Suraj). Replace them with the federation's own when you can.

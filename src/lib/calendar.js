@@ -12,7 +12,7 @@ export function calendarFile(tournament) {
   return [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Kabaddi Federation//Fixtures//EN',
+    'PRODID:-//BC United Kabaddi Federation//Fixtures//EN',
     'BEGIN:VEVENT',
     `UID:${tournament.slug}-${compact(tournament.start)}@kabaddi-federation`,
     `DTSTAMP:${stamp}`,
